@@ -6,107 +6,41 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#241044">
 <title>Şevval'e Özel 🎀</title>
-
 <style>
 *{box-sizing:border-box}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- background:linear-gradient(145deg,#170b2c,#32134d,#602b70);
- color:white;
- min-height:100vh;
-}
-button,input{font:inherit}
-button{cursor:pointer}
-.hidden{display:none!important}
-#login{
- min-height:100vh;display:flex;align-items:center;
- justify-content:center;padding:22px;
-}
-.login-card{
- width:100%;max-width:390px;text-align:center;
- padding:35px 25px;border-radius:28px;
- background:rgba(255,255,255,.10);
- border:1px solid rgba(255,255,255,.2);
- box-shadow:0 15px 50px #0005;
-}
-.bow{font-size:55px}
-.login-card h1{color:#ffb6e5}
-.login-card p{color:#ead8f4}
-input{
- width:100%;padding:15px;border:0;border-radius:14px;
- background:#fff;color:#32134d;outline:none;margin:12px 0;
-}
-.primary{
- border:0;border-radius:14px;padding:14px 22px;
- background:linear-gradient(90deg,#f47bc7,#a76bfa);
- color:white;font-weight:bold;width:100%;
-}
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(145deg,#170b2c,#32134d,#602b70);color:white;min-height:100vh}
+button,input{font:inherit}button{cursor:pointer}.hidden{display:none!important}
+#login{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:22px}
+.login-card{width:100%;max-width:390px;text-align:center;padding:35px 25px;border-radius:28px;background:#ffffff1a;border:1px solid #ffffff33;box-shadow:0 15px 50px #0005}
+.bow{font-size:55px}.login-card h1,header h1{color:#ffb6e5}.login-card p{color:#ead8f4}
+input{width:100%;padding:15px;border:0;border-radius:14px;background:white;color:#32134d;outline:none;margin:12px 0}
+.primary{border:0;border-radius:14px;padding:14px 22px;background:linear-gradient(90deg,#f47bc7,#a76bfa);color:white;font-weight:bold;width:100%}
 #loginError{color:#ffb5d5;min-height:20px}
-header{
- padding:22px 18px;text-align:center;
- background:rgba(0,0,0,.18);
- border-bottom:1px solid #ffffff20;
-}
-header h1{margin:5px;color:#ffb6e5}
-header p{margin:7px;color:#e7c8fa}
-nav{
- display:flex;gap:8px;justify-content:center;
- flex-wrap:wrap;padding:15px;
- position:sticky;top:0;background:#241044ee;
- z-index:5;
-}
-nav button,.filter{
- border:1px solid #ffffff30;border-radius:30px;
- background:#ffffff12;color:white;padding:10px 15px;
-}
+header{padding:22px 18px;text-align:center;background:#0003;border-bottom:1px solid #ffffff20}
+header h1{margin:5px}header p{margin:7px;color:#e7c8fa}
+nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:15px;position:sticky;top:0;background:#241044ee;z-index:5}
+nav button,.filter{border:1px solid #ffffff30;border-radius:30px;background:#ffffff12;color:white;padding:10px 15px}
 nav button.active,.filter.active{background:#d65eb6}
 main{max-width:1000px;margin:auto;padding:15px}
 .section-title{color:#ffb6e5;margin:22px 0 12px}
-.welcome{
- background:linear-gradient(120deg,#a44bb4,#59318c);
- padding:25px;border-radius:22px;margin:8px 0 20px;
-}
-.welcome h2{margin-top:0}
-.albums{
- display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
- gap:13px;
-}
-.album{
- border:1px solid #ffffff25;border-radius:20px;
- padding:20px 12px;text-align:center;
- background:#ffffff12;cursor:pointer;
- transition:.2s;
-}
-.album:active{transform:scale(.97)}
-.album .emoji{font-size:38px}
-.album h3{font-size:16px;margin:10px 0 5px}
-.album p{font-size:12px;color:#e4cce9;margin:0}
-.tools{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}
-.tools input{flex:1;min-width:160px;margin:0}
-.track{
- display:flex;align-items:center;gap:12px;
- background:#ffffff12;border:1px solid #ffffff18;
- border-radius:15px;padding:13px;margin:9px 0;
-}
-.track-icon{font-size:25px}
-.track-info{flex:1;min-width:0}
-.track-info strong{display:block;font-size:14px}
-.track-info small{color:#d8b9e8}
-.track button{
- border:0;border-radius:12px;padding:9px 11px;
- background:#d65eb6;color:white;
-}
+.welcome{background:linear-gradient(120deg,#a44bb4,#59318c);padding:25px;border-radius:22px;margin:8px 0 20px}
+.albums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.album{border:1px solid #ffffff25;border-radius:20px;padding:20px 12px;text-align:center;background:#ffffff12;cursor:pointer;transition:.2s}
+.album:active{transform:scale(.97)}.album .emoji{font-size:38px}
+.album h3{font-size:16px;margin:10px 0 5px}.album p{font-size:12px;color:#e4cce9;margin:0}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.tools input{flex:1;min-width:160px;margin:0}
+.track{display:flex;align-items:center;gap:12px;background:#ffffff12;border:1px solid #ffffff18;border-radius:15px;padding:13px;margin:9px 0}
+.track-icon{font-size:25px}.track-info{flex:1;min-width:0}.track-info strong{display:block;font-size:14px}.track-info small{color:#d8b9e8}
+.track button{border:0;border-radius:12px;padding:9px 11px;background:#d65eb6;color:white}
 .favorite{background:transparent!important;font-size:20px}
 footer{text-align:center;padding:35px 15px;color:#e9c9ef}
-#player{
- position:sticky;bottom:0;background:#241044;
- padding:13px;text-align:center;border-top:1px solid #ffffff25;
-}
-#player a{color:#ffb6e5}
+#player{position:sticky;bottom:0;background:#241044;padding:13px;text-align:center;border-top:1px solid #ffffff25;z-index:10;box-shadow:0 -5px 20px #0004}
+#nowPlaying{display:block;color:#ffb6e5;font-weight:bold;margin-bottom:10px}
+#youtubePlayer{max-width:560px;margin:auto}
+#youtubePlayer iframe{width:100%;height:210px;border:0;border-radius:14px}
+@media(max-width:420px){nav{gap:5px}nav button{padding:9px 11px;font-size:13px}.track{gap:8px;padding:10px}.track button{padding:8px}}
 </style>
 </head>
-
 <body>
 
 <section id="login">
@@ -128,14 +62,12 @@ footer{text-align:center;padding:35px 15px;color:#e9c9ef}
  <h1>Şevval'in Müzik Dünyası</h1>
  <p>Her şarkıda sana ait bir his var...</p>
 </header>
-
 <nav>
  <button class="active" onclick="showPage('home',this)">Ana Sayfa</button>
  <button onclick="showPage('albums',this)">Albümler</button>
  <button onclick="showPage('songs',this)">Şarkılar</button>
  <button onclick="showPage('favorites',this)">Favoriler ♥</button>
 </nav>
-
 <main>
 <section id="home">
  <div class="welcome">
@@ -152,21 +84,16 @@ footer{text-align:center;padding:35px 15px;color:#e9c9ef}
   <p style="text-align:right">Mehmet'ten, sana özel...</p>
  </div>
 </section>
-
 <section id="albums" class="hidden">
  <h2 class="section-title">Albümler 🎵</h2>
  <div class="albums" id="albumList"></div>
 </section>
-
 <section id="songs" class="hidden">
  <h2 class="section-title">Bütün Şarkılar</h2>
- <div class="tools">
-  <input id="search" placeholder="Şarkı ara..." oninput="renderSongs()">
- </div>
+ <div class="tools"><input id="search" placeholder="Şarkı ara..." oninput="renderSongs()"></div>
  <div class="tools" id="filters"></div>
  <div id="songList"></div>
 </section>
-
 <section id="favorites" class="hidden">
  <h2 class="section-title">Favorilerin ♥</h2>
  <div id="favoriteList"></div>
@@ -175,9 +102,8 @@ footer{text-align:center;padding:35px 15px;color:#e9c9ef}
 
 <div id="player">
  <span id="nowPlaying">Bir şarkı seç 💗</span>
- <div><a id="youtubeLink" href="#" target="_blank" rel="noopener" class="hidden">YouTube'da aç ▶</a></div>
+ <div id="youtubePlayer"></div>
 </div>
-
 <footer>
  <div style="font-size:25px">🎀 💜 🎀</div>
  Şevval'e sevgiyle hazırlandı.
@@ -185,70 +111,61 @@ footer{text-align:center;padding:35px 15px;color:#e9c9ef}
 </div>
 
 <script>
-const PASSWORD = "Sevval1905!";
+const PASSWORD="Sevval1905!";
 
-const albums = [
- {id:"no1",name:"No.1",emoji:"🖤",desc:"8 şarkı"},
- {id:"killoki",name:"13 Killoki",emoji:"💜",desc:"7 şarkı"},
- {id:"similar",name:"Benzer Tarzlar",emoji:"🎧",desc:"6 şarkı"},
- {id:"emotional",name:"Duygusal Şarkılar",emoji:"🌹",desc:"9 şarkı"}
+const albums=[
+{id:"no1",name:"No.1",emoji:"🖤",desc:"8 şarkı"},
+{id:"killoki",name:"13 Killoki",emoji:"💜",desc:"7 şarkı"},
+{id:"similar",name:"Benzer Tarzlar",emoji:"🎧",desc:"6 şarkı"},
+{id:"emotional",name:"Duygusal Şarkılar",emoji:"🌹",desc:"9 şarkı"}
 ];
 
-const songs = [
-["Yarım Kalan Sigara","No.1","no1"],
-["Böyle İyi","No.1","no1"],
-["Dünya Gül Bana","No.1","no1"],
-["Hiç Işık Yok","No.1","no1"],
-["Bu Benim Hayatım","No.1","no1"],
-["Tekel Mavisi","No.1","no1"],
-["Olmasa Da Olur","No.1","no1"],
-["Harikalar Diyarında II","No.1","no1"],
-
-["SUBARU","13 Killoki","killoki"],
-["ŞEHRİM BEREKETLİ (Ba Sing Se)","13 Killoki","killoki"],
-["DREYKO TATİLDE","13 Killoki","killoki"],
-["Yardım Et Tanrım","13 Killoki","killoki"],
-["Pembe Yalanlar","13 Killoki","killoki"],
-["SWAG","13 Killoki","killoki"],
-["NASCAR 2","13 Killoki","killoki"],
-
-["Olur Mu","Gazapizm","similar"],
-["Geceler","Ezhel","similar"],
-["Toz Taneleri","Sagopa Kajmer","similar"],
-["Son Kez","Rota","similar"],
-["Denedim","Reckol","similar"],
-["Senden & Benden","Şanışer","similar"],
-
-["İntihaşk","Onur Can Özcan","emotional"],
-["Yaramızda Kalsın","Onur Can Özcan","emotional"],
-["Ben Seni Çok Sevdim","Cem Adrian","emotional"],
-["Belki","Dedublüman","emotional"],
-["Unutmak Öyle Kolay mı Sandın","Semicenk","emotional"],
-["Nalan","Emir Can İğrek","emotional"],
-["Sar Bu Şehri","Canozan","emotional"],
-["Altüst Olmuşum","Mavi Gri","emotional"],
-["Sen Sevda mısın","Buray","emotional"]
+const songs=[
+["Yarım Kalan Sigara","No.1","no1","KK4Z2Ecm1JY"],
+["Böyle İyi","No.1","no1","_HKE-OwhjDE"],
+["Dünya Gül Bana","No.1","no1","LU5FrAKJmYQ"],
+["Hiç Işık Yok","No.1","no1","5PnEC4__CyM"],
+["Bu Benim Hayatım","No.1","no1","NRMTI-qBFQM"],
+["Tekel Mavisi","No.1","no1","1e87wv-nsyU"],
+["Olmasa Da Olur","No.1","no1","LtI4x2JBjmc"],
+["Harikalar Diyarında II","No.1","no1","BzjeUUfG3qw"],
+["SUBARU","13 Killoki","killoki","b46p-Bmxm00"],
+["ŞEHRİM BEREKETLİ (Ba Sing Se)","13 Killoki","killoki","-E8v9-RK8tQ"],
+["DREYKO TATİLDE","13 Killoki","killoki","NM0gOcqLW5Q"],
+["Yardım Et Tanrım","13 Killoki","killoki","flwJtzEvswI"],
+["Pembe Yalanlar","13 Killoki","killoki","WXdj4HVRJng"],
+["SWAG","13 Killoki","killoki","bEzcSlzXjro"],
+["NASCAR 2","13 Killoki","killoki","SrXLrl0yHEk"],
+["Olur Mu","Gazapizm","similar","mw0_NiA2tx4"],
+["Geceler","Ezhel","similar","WPBocIOQTlk"],
+["Toz Taneleri","Sagopa Kajmer","similar","Eo_nV-Yrg0s"],
+["Son Kez","Rota","similar","aSRlSZ9iB8M"],
+["Denedim","Reckol","similar","Sczc5yIa0zM"],
+["Senden & Benden","Şanışer","similar","PLe1fqI-2mc"],
+["İntihaşk","Onur Can Özcan","emotional","ea-iYTl_teU"],
+["Yaramızda Kalsın","Onur Can Özcan","emotional","PqZ6qcFxO4w"],
+["Ben Seni Çok Sevdim","Cem Adrian","emotional","sTVzvNXxbFg"],
+["Belki","Dedublüman","emotional","wlngPtf47Ps"],
+["Unutmak Öyle Kolay mı Sandın","Semicenk","emotional","51Vn6pnLgBc"],
+["Nalan","Emir Can İğrek","emotional","NZ926mNdt1w"],
+["Sar Bu Şehri","Canozan","emotional","oD6fL4yyhDk"],
+["Altüst Olmuşum","Mavi Gri","emotional","g0nFXZ-kpL4"],
+["Sen Sevda mısın","Buray","emotional","_l_HAOSBGYKc"]
 ];
 
 let currentFilter="all";
 let favorites=JSON.parse(localStorage.getItem("sevvalFavorites")||"[]");
 
 function unlock(){
- const value=document.getElementById("password").value;
- if(value===PASSWORD){
+ if(document.getElementById("password").value===PASSWORD){
   document.getElementById("login").classList.add("hidden");
   document.getElementById("site").classList.remove("hidden");
-  renderAlbums();
-  renderSongs();
-  renderFilters();
+  renderAlbums();renderFilters();renderSongs();
  }else{
   document.getElementById("loginError").textContent="Şifre yanlış, tekrar dene. 💗";
  }
 }
-
-document.getElementById("password").addEventListener("keydown",e=>{
- if(e.key==="Enter")unlock();
-});
+document.getElementById("password").addEventListener("keydown",e=>{if(e.key==="Enter")unlock()});
 
 function showPage(id,button){
  document.querySelectorAll("main section").forEach(s=>s.classList.add("hidden"));
@@ -258,41 +175,28 @@ function showPage(id,button){
  if(id==="favorites")renderFavorites();
  if(id==="songs")renderSongs();
 }
-
 function albumCard(a){
- return `<div class="album" onclick="openAlbum('${a.id}')">
- <div class="emoji">${a.emoji}</div>
- <h3>${a.name}</h3><p>${a.desc}</p></div>`;
+ return `<div class="album" onclick="openAlbum('${a.id}')"><div class="emoji">${a.emoji}</div><h3>${a.name}</h3><p>${a.desc}</p></div>`;
 }
-
 function renderAlbums(){
  const html=albums.map(albumCard).join("");
  document.getElementById("albumList").innerHTML=html;
  document.getElementById("homeAlbums").innerHTML=html;
 }
-
 function openAlbum(id){
- currentFilter=id;
- showPage("songs",document.querySelectorAll("nav button")[2]);
- renderFilters();
- renderSongs();
+ currentFilter=id;showPage("songs",document.querySelectorAll("nav button")[2]);
+ renderFilters();renderSongs();
 }
-
 function renderFilters(){
  const filters=[{id:"all",name:"Hepsi"},...albums.map(a=>({id:a.id,name:a.name}))];
  document.getElementById("filters").innerHTML=filters.map(f=>
  `<button class="filter ${currentFilter===f.id?"active":""}" onclick="setFilter('${f.id}')">${f.name}</button>`
  ).join("");
 }
-
-function setFilter(id){
- currentFilter=id;
- renderFilters();
- renderSongs();
-}
+function setFilter(id){currentFilter=id;renderFilters();renderSongs()}
 
 function songCard(song,index){
- const [name,artist,album]=song;
+ const [name,artist]=song;
  const liked=favorites.includes(index);
  return `<div class="track">
  <div class="track-icon">🎵</div>
@@ -301,44 +205,33 @@ function songCard(song,index){
  <button class="favorite" onclick="toggleFavorite(${index})">${liked?"❤️":"🤍"}</button>
  </div>`;
 }
-
 function renderSongs(){
  const query=(document.getElementById("search")?.value||"").toLocaleLowerCase("tr");
  const filtered=songs.map((s,i)=>({s,i})).filter(x=>
  (currentFilter==="all"||x.s[2]===currentFilter)&&
- (x.s[0]+" "+x.s[1]).toLocaleLowerCase("tr").includes(query)
- );
+ (x.s[0]+" "+x.s[1]).toLocaleLowerCase("tr").includes(query));
  document.getElementById("songList").innerHTML=filtered.length?
  filtered.map(x=>songCard(x.s,x.i)).join(""):"Şarkı bulunamadı.";
 }
-
 function playSong(index){
- const [name,artist]=songs[index];
- const query=encodeURIComponent(artist+" "+name+" resmi");
- document.getElementById("nowPlaying").textContent="Seçtin: "+name+" — "+artist;
- const link=document.getElementById("youtubeLink");
- link.href="https://www.youtube.com/results?search_query="+query;
- link.classList.remove("hidden");
+ const [name,artist,album,videoId]=songs[index];
+ document.getElementById("nowPlaying").textContent="🎵 Şimdi çalıyor: "+name+" — "+artist;
+ document.getElementById("youtubePlayer").innerHTML=
+ `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0"
+ title="${name}" allow="autoplay; encrypted-media; picture-in-picture"
+ allowfullscreen loading="lazy"></iframe>`;
+ document.getElementById("player").scrollIntoView({behavior:"smooth",block:"end"});
 }
-
 function toggleFavorite(index){
- if(favorites.includes(index)){
-  favorites=favorites.filter(x=>x!==index);
- }else{
-  favorites.push(index);
- }
+ favorites=favorites.includes(index)?favorites.filter(x=>x!==index):[...favorites,index];
  localStorage.setItem("sevvalFavorites",JSON.stringify(favorites));
- renderSongs();
- renderFavorites();
+ renderSongs();renderFavorites();
 }
-
 function renderFavorites(){
  document.getElementById("favoriteList").innerHTML=favorites.length?
  favorites.map(i=>songCard(songs[i],i)).join(""):"Henüz favori şarkın yok. 🤍";
 }
-
 renderAlbums();
 </script>
 </body>
 </html>
-
